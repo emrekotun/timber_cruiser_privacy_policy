@@ -1,92 +1,44 @@
-## Privacy Policy
+# Privacy Policy: Timber Cruiser: Log Calculator
 
-**Timber Cruiser Lite** is committed to protecting your privacy. This Privacy Policy explains how your information is handled when you use the Timber Cruiser Lite mobile application (the "App").
+Effective date: December 31, 2026
 
----
+This policy covers the Timber Cruiser: Log Calculator app ("the app") for iPhone, iPad and Mac, published by Emre Kotun.
 
-### 1. Information We Collect
+## Data that stays on your device
+Your cruises (trees, plots, boundaries, prices, notes, photos and coordinates) are stored on your device. We do not
+receive them. They leave the device only when you export or share them, or through device backups you have turned on.
 
-Timber Cruiser Lite is designed to work **fully offline** and does **not collect, transmit, or store any personal data**.
+There is no account and no login.
 
-Specifically:
+## Data collected when the app runs
+- **Purchases.** We use RevenueCat to process and verify purchases and subscriptions. RevenueCat receives your purchase
+  history, a random app user ID and basic technical data such as app version, device type, OS version, country and IP
+  address. We use this to unlock Pro, restore purchases and understand sales. Payment is handled by Apple; we never see
+  your card details. See https://www.revenuecat.com/privacy.
+- **Apple Ads attribution (iPhone and iPad).** The app passes an Apple attribution token to RevenueCat, which tells us
+  whether an install came from one of our App Store ads and which campaign. It is not used to track you across other
+  companies' apps or websites.
+- **Maps.** Map images come from Apple Maps, so Apple receives the map area being viewed under Apple's privacy policy.
 
-* We do **not** collect personal identifiers (name, email, address, phone number, etc.).
-* We do **not** collect usage analytics or tracking data.
-* We do **not** require account creation or login.
+We do not sell your data or show ads in the app. We require service providers that handle this data to protect it to the
+standard described here.
 
-All data you enter (tree measurements, species, prices, calculations) is stored **locally on your device only**.
+## Permissions
+Each permission is optional and is requested only when you use the feature.
+- **Location:** tag stands, plots and trees, navigate to plots and show the compass.
+- **Camera and photos:** attach photos to trees.
+- **Microphone and speech recognition:** voice entry, recognized on the device. Audio is not uploaded or stored.
+- **Bluetooth:** read measurements from calipers, hypsometers and rangefinders.
 
----
+You can withdraw any permission in the system Settings.
 
-### 2. How Your Data Is Used
+## Retention and deletion
+Delete cruise data in the app or by deleting the app. Purchase and attribution records are kept while they are needed to
+provide your purchase and meet legal obligations. To request deletion or a copy, email us with your approximate purchase
+date and product.
 
-Any data you input into the App is used solely to:
+## Children
+The app is not directed at children under 13.
 
-* Calculate timber volume using the Doyle Log Rule
-* Estimate timber value based on user-defined prices
-* Generate charts and visual summaries
-* Export reports in **PDF** or **CSV** format
-
-Your data is never accessed by us and never leaves your device unless **you explicitly export or share it**.
-
----
-
-### 3. Data Sharing
-
-We do **not** share data with third parties.
-
-Timber Cruiser Lite:
-
-* Does not use third-party analytics SDKs
-* Does not use advertising frameworks
-* Does not integrate cloud services
-
----
-
-### 4. Permissions
-
-The App may request access only to features necessary for its core functionality:
-
-* **File Storage** – to export PDF or CSV reports
-* **Sensors** (Compass / Motion) – to provide compass and clinometer tools
-
-These permissions are used strictly on-device and are never used to collect or transmit personal data.
-
----
-
-### 5. Offline-First Design
-
-Timber Cruiser Lite works **100% offline**.
-
-* No internet connection is required
-* No background network activity occurs
-
-This ensures maximum privacy and reliability in remote field conditions.
-
----
-
-### 6. Children's Privacy
-
-Timber Cruiser Lite does not target children and does not knowingly collect any information from children under the age of 13.
-
----
-
-### 7. Changes to This Privacy Policy
-
-We may update this Privacy Policy from time to time. Any changes will be reflected in the App Store listing and on the policy page.
-
-Continued use of the App after changes constitutes acceptance of the updated policy.
-
----
-
-### 8. Contact
-
-If you have any questions about this Privacy Policy, you may contact us at:
-
-**Email:** [ktnapps@gmail.com](mailto:ktnapps@gmail.com)
-
----
-
-**Effective Date:** December 2025
-
-Timber Cruiser Lite – Simple. Offline. Private.
+## Changes and contact
+Changes are posted on this page. Questions or requests: ktnapps@gmail.com
